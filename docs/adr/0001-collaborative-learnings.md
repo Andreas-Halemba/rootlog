@@ -1,0 +1,3 @@
+# Collaborative, versioned Learnings
+
+Event Records remain immutable evidence of what a Caller submitted. Learnings derived from those records are owned by their Team rather than their original author: every Team member may create, edit, extend, archive, and restore accessible Learnings without requiring author approval. Rootlog preserves a revision history with editor, timestamp, and change details so collaboration does not erase accountability or become a bottleneck. Archiving is a soft delete: it hides a Learning from normal views but retains it, its revisions, and its referenced Event Records for restoration.

@@ -1,0 +1,67 @@
+# Dependencies and build output
+/vendor/
+/node_modules/
+/public/build/
+/public/hot
+/bootstrap/ssr/
+
+# Laravel runtime and generated files
+/storage/*.key
+/storage/logs/*
+!/storage/logs/.gitignore
+/storage/framework/cache/*
+!/storage/framework/cache/.gitignore
+/storage/framework/sessions/*
+!/storage/framework/sessions/.gitignore
+/storage/framework/testing/*
+!/storage/framework/testing/.gitignore
+/storage/framework/views/*
+!/storage/framework/views/.gitignore
+/bootstrap/cache/*
+!/bootstrap/cache/.gitignore
+
+# Environment and credentials
+.env
+.env.*
+!.env.example
+!.env.testing.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.jks
+*.keystore
+secrets/
+
+# Local tooling and editor state
+.phpunit.result.cache
+.phpunit.cache/
+.pest/
+.phpstan.cache
+.phpstan.result.cache
+/.idea/
+/.vscode/
+/.zed/
+*.swp
+*.swo
+.DS_Store
+
+# Herd local state
+.herd/
+
+# Docker Compose local state and persistent service data
+compose.override.yaml
+compose.override.yml
+docker-compose.override.yml
+.docker/
+postgres-data/
+redis-data/
+
+# Frontend tooling
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+coverage/

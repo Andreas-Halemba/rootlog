@@ -1,0 +1,3 @@
+# Inertia and Vue frontend
+
+Rootlog uses Laravel with Inertia, Vue 3, TypeScript, and Tailwind for its web application. This preserves Laravel's server-side routing and authorization while providing a responsive client-side experience for investigation timelines, collaborative Learning revisions, search, filters, and visualizations. We deliberately do not use Livewire for the primary application UI because Rootlog prioritizes low-latency interactions and a snappy, enjoyable user experience.
